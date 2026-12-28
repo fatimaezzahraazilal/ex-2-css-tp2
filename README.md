@@ -1,3 +1,3 @@
-# EX-2-CSS-TP2
+# ELOUATIA·WIND
 
 Projet HTML/CSS synchronisé depuis **QuickLab2.0 (M104 · CMC Guelmim — OFPPT)**.
